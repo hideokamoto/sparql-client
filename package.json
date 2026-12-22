@@ -50,7 +50,7 @@
     "@types/node": "^22.10.1",
     "@types/sparql-http-client": "^3.0.5",
     "typescript": "^5.7.2",
-    "vite": "^6.4.5",
+    "vite": "^6.4.6",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.1.0"
   }
